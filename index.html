@@ -8,7 +8,30 @@ body:before{background:radial-gradient(ellipse 45% 56% at 23% 40%,#164fc58c,tran
 .actions a,.grid a,article,.links a{position:relative;isolation:isolate;overflow:hidden;border-color:#d3eaff55;box-shadow:inset 0 1px 1px #ffffff85,inset 0 -2px 5px #95caff26,0 10px 30px #0004}
 .actions a::after,.grid a::after,article::after,.links a::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:radial-gradient(150px circle at var(--gx,18%) var(--gy,0%),#ddf4ff32,transparent),linear-gradient(175deg,#ffffff12,transparent 45%)}
 .actions a:last-child{background:linear-gradient(150deg,#aacfff42,#4d88df24 60%,#aacfff33)}
-</style></head>
+</style><style>
+.arrow{display:inline-block;width:.56em;height:.56em;border-top:1.6px solid;border-right:1.6px solid;margin:0 .13em 0 .55em;position:relative}.arrow:after{content:"";position:absolute;right:0;top:0;width:138%;height:1.5px;background:currentColor;transform-origin:right center;transform:rotate(-45deg)}
+main,footer{overflow:clip}
+.actions,.links{position:relative;isolation:isolate}
+.lens{position:absolute;pointer-events:none;z-index:-1;left:50%;top:50%;transform:translate(-50%,-50%)}
+body :is(.actions,.links) a:nth-child(n),body header button{
+ background:radial-gradient(ellipse 75% 110% at 16% 0%,#ffffff38,transparent 82%),linear-gradient(162deg,#edf5ff16,#edf5ff09 63%,#ffffff21);
+ border:1px solid #e9f6ff69;
+ box-shadow:inset 0 1px 1px #fffd,inset 1px 0 2px #ffffff70,inset -1px -2px 3px #d7efff70,inset 0 0 9px #c7e5ff38,0 7px 14px #01040c4d,0 2px 3px #0004;
+ -webkit-backdrop-filter:blur(2.5px) saturate(130%);backdrop-filter:blur(2.5px) saturate(130%);
+ color:white;text-shadow:0 1px 5px #00112dd9;border-radius:100px;
+}
+body .actions a{min-height:60px;padding:16px 29px;font-weight:600;font-size:17px}
+body :is(.actions,.links) a:before{inset:0;transform:none;transition:none;border-radius:inherit;background:linear-gradient(145deg,#fff 2%,transparent 28%,transparent 62%,#ffffffbc 88%,transparent);padding:1px;-webkit-mask:linear-gradient(white 0 0) content-box,linear-gradient(white 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+body :is(.actions,.links) a:after{background:radial-gradient(95px circle at var(--gx,75%) var(--gy,110%),#ffffff2b,transparent),linear-gradient(#fff2,transparent 20%,transparent 81%,#e8f6ff16)}
+body :is(.actions,.links) a:hover{transform:none;text-decoration:none}
+body :is(.actions,.links) a:active{transform:scale(.965)}
+.actions{margin-top:46px}
+@media(max-width:1000px){body .actions a{font-size:14px;padding:12px 16px;min-height:52px}.actions{gap:12px}}
+@media(max-width:740px){.actions{margin-top:32px}}
+@media(max-width:430px){body .actions a{padding:12px 10px;font-size:13px}.actions{gap:8px}}
+@media(max-width:370px){body .actions a{width:min(85%,250px)}}
+</style>
+</head>
 <body id="home">
 <header><div class="bar"><a href="#home" aria-label="Gokul Gari home"><img src="mark.png" alt="Gokul"></a>
 <nav id="nav"><a href="#home">Home</a><a href="#skills">Skills</a><a href="#about">About me</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#contact">Contact me</a></nav>
@@ -18,20 +41,20 @@ body:before{background:radial-gradient(ellipse 45% 56% at 23% 40%,#164fc58c,tran
 <img src="portrait.jpg" alt="Gokul Gari">
 <div><div class="name">GOKUL GARI</div><h1>Web Developer &amp;<br><em>Graphic Designer</em></h1>
 <p>I design interfaces in Figma and build responsive websites with React and JavaScript. My background in graphic design and video editing shapes how I use colour, layout and motion on the web.</p>
-<div class="actions"><a href="https://github.com/ggOOKKuull12345">Go to my GitHub ↗</a><a href="https://drive.google.com/file/d/15jtQJ94rrqfHZwxxCewILgd_GOacw-ic/view?usp=drive_link" target="_blank">View my résumé ↗</a></div></div></section>
+<div class="actions"><a href="https://github.com/ggOOKKuull12345">Go to my GitHub<span class="arrow" aria-hidden="true"></span></a><a href="https://drive.google.com/file/d/15jtQJ94rrqfHZwxxCewILgd_GOacw-ic/view?usp=drive_link" target="_blank">View my résumé<span class="arrow" aria-hidden="true"></span></a></div></div></section>
 <section id="skills" class="wrap block"><h2><em>Tech Stack</em> I Use</h2><div class="stack"><span><img src="react.svg" alt="">React</span><span><img src="javascript.svg" alt="">JavaScript</span><span><img src="html5.svg" alt="">HTML5</span><span><img src="css3.svg" alt="">CSS3</span><span><img src="tailwindcss.svg" alt="">Tailwind CSS</span><span><img src="mongodb.svg" alt="">MongoDB</span><span><img src="figma.svg" alt="">Figma</span><span><img src="git.svg" alt="">Git</span></div></section>
-<section class="wrap block" id="about"><h2><em>About</em> Me</h2><div class="about"><div><p>I studied Computer Science and Engineering at BIT Sindri in Dhanbad (2022–2026). I enjoy working on both sides of a screen, sketching flows and prototypes in Figma, then building them with React and Tailwind CSS.</p><p>Outside web development, I edit photos and videos and practise solving problems in C and C++.</p><h3>5-star coder on HackerRank</h3><a class="under" href="https://drive.google.com/file/d/1CcP0iNFgBZLnN-iGHFh62FH1-VrYM7lQ/view">Smart India Hackathon · Internal selection ↗</a><br><a class="under" href="https://ggookkuull12345.github.io/profilecard/">Profile card ↗</a></div><img src="about.jpg" alt="" loading="lazy"></div></section>
+<section class="wrap block" id="about"><h2><em>About</em> Me</h2><div class="about"><div><p>I studied Computer Science and Engineering at BIT Sindri in Dhanbad (2022–2026). I enjoy working on both sides of a screen, sketching flows and prototypes in Figma, then building them with React and Tailwind CSS.</p><p>Outside web development, I edit photos and videos and practise solving problems in C and C++.</p><h3>5-star coder on HackerRank</h3><a class="under" href="https://drive.google.com/file/d/1CcP0iNFgBZLnN-iGHFh62FH1-VrYM7lQ/view">Smart India Hackathon · Internal selection<span class="arrow" aria-hidden="true"></span></a><br><a class="under" href="https://ggookkuull12345.github.io/profilecard/">Profile card<span class="arrow" aria-hidden="true"></span></a></div><img src="about.jpg" alt="" loading="lazy"></div></section>
 <section id="experience" class="wrap block"><h2>Work <em>Experience</em></h2>
-<article><small>Jul – Aug 2025</small><div><h3>Web Development Intern · BCCL</h3><p>Reworked page layouts and improved frontend performance using React and Vite at Bharat Coking Coal Limited.</p></div><a class="under" href="https://github.com/ggOOKKuull12345/bccl">View code ↗</a></article>
-<article><small>Dec 2023 – Jan 2024</small><div><h3>Web Developer · Bharat Intern</h3><p>Built a personal portfolio and a Netflix interface with HTML, CSS and JavaScript.</p></div><a class="under" href="https://drive.google.com/file/d/13tHKLP5yChajaJfldgAUSu-5UTcxH_I7/view">Certificate ↗</a></article></section>
+<article><small>Jul – Aug 2025</small><div><h3>Web Development Intern · BCCL</h3><p>Reworked page layouts and improved frontend performance using React and Vite at Bharat Coking Coal Limited.</p></div><a class="under" href="https://github.com/ggOOKKuull12345/bccl">View code<span class="arrow" aria-hidden="true"></span></a></article>
+<article><small>Dec 2023 – Jan 2024</small><div><h3>Web Developer · Bharat Intern</h3><p>Built a personal portfolio and a Netflix interface with HTML, CSS and JavaScript.</p></div><a class="under" href="https://drive.google.com/file/d/13tHKLP5yChajaJfldgAUSu-5UTcxH_I7/view">Certificate<span class="arrow" aria-hidden="true"></span></a></article></section>
 <section id="work" class="wrap block"><h2>Check My <em>Projects</em></h2>
 <div class="grid">
-<a href="https://github.com/ggOOKKuull12345/bccl"><div class="cover mine"><strong>BCCL</strong></div><h3>BCCL website ↗</h3><p>Updated the interface for Bharat Coking Coal Limited during my frontend internship in Dhanbad.</p><small>React / Vite</small></a>
-<a href="https://github.com/ggOOKKuull12345/Student-Record-Management"><div class="cover data"><strong>DataOps<span>_</span></strong></div><h3>Student records ↗</h3><p>A C program for organising student details and keeping records up to date.</p><small>C / Data management</small></a>
-<a href="https://github.com/ggOOKKuull12345/g-netflix"><div class="cover movie"><strong>G-NETFLIX</strong></div><h3>Netflix interface ↗</h3><p>A recreation of the Netflix landing page built to practise layout, styling and JavaScript interactions.</p><small>HTML / CSS / JavaScript</small></a>
-</div><a class="under" href="https://github.com/ggOOKKuull12345?tab=repositories">All projects on GitHub ↗</a></section>
+<a href="https://github.com/ggOOKKuull12345/bccl"><div class="cover mine"><strong>BCCL</strong></div><h3>BCCL website<span class="arrow" aria-hidden="true"></span></h3><p>Updated the interface for Bharat Coking Coal Limited during my frontend internship in Dhanbad.</p><small>React / Vite</small></a>
+<a href="https://github.com/ggOOKKuull12345/Student-Record-Management"><div class="cover data"><strong>DataOps<span>_</span></strong></div><h3>Student records<span class="arrow" aria-hidden="true"></span></h3><p>A C program for organising student details and keeping records up to date.</p><small>C / Data management</small></a>
+<a href="https://github.com/ggOOKKuull12345/g-netflix"><div class="cover movie"><strong>G-NETFLIX</strong></div><h3>Netflix interface<span class="arrow" aria-hidden="true"></span></h3><p>A recreation of the Netflix landing page built to practise layout, styling and JavaScript interactions.</p><small>HTML / CSS / JavaScript</small></a>
+</div><a class="under" href="https://github.com/ggOOKKuull12345?tab=repositories">All projects on GitHub<span class="arrow" aria-hidden="true"></span></a></section>
 </main>
-<footer id="contact"><div class="wrap"><h2><em>Contact</em> Me</h2><a class="mail" href="mailto:gokulgari120@gmail.com">gokulgari120@gmail.com ↗</a><div class="links"><a href="https://github.com/ggOOKKuull12345">GitHub ↗</a><a href="https://www.linkedin.com/in/gokulgari/">LinkedIn ↗</a><a href="#home">Back to top ↑</a></div></div></footer>
+<footer id="contact"><div class="wrap"><h2><em>Contact</em> Me</h2><a class="mail" href="mailto:gokulgari120@gmail.com">gokulgari120@gmail.com<span class="arrow" aria-hidden="true"></span></a><div class="links"><a href="https://github.com/ggOOKKuull12345">GitHub<span class="arrow" aria-hidden="true"></span></a><a href="https://www.linkedin.com/in/gokulgari/">LinkedIn<span class="arrow" aria-hidden="true"></span></a><a href="#home">Back to top ↑</a></div></div></footer>
 <script>
 const menu=document.querySelector('button'),nav=document.querySelector('nav');
 function toggle(open){menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰';nav.classList.toggle('show',open)}
@@ -53,4 +76,56 @@ if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matche
   el.addEventListener('pointerleave',()=>{el.style.removeProperty('--gx');el.style.removeProperty('--gy')});
  });
 }
-</script></body></html>
+</script><script>
+/* Paint the same ribbon outside and through each rounded glass lens. */
+for(const row of document.querySelectorAll('.actions,.links')){
+ const canvas=document.createElement('canvas');
+ canvas.className='lens';canvas.setAttribute('aria-hidden','true');row.append(canvas);
+ const ctx=canvas.getContext('2d');
+ if(!ctx)continue;
+ function render(){
+  const rect=row.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);
+  const W=Math.round(rect.width+360),H=Math.round(rect.height+160);
+  canvas.width=Math.round(W*d);canvas.height=Math.round(H*d);
+  canvas.style.width=W+'px';canvas.style.height=H+'px';
+  const w=canvas.width,h=canvas.height;
+  ctx.scale(d,d);
+  const center=H/2;
+  for(let i=0;i<2;i++){
+   ctx.save();ctx.globalCompositeOperation='screen';
+   for(let j=0;j<112;j++){
+    const t=j/111, y=center+(t-.5)*73;
+    ctx.beginPath();ctx.moveTo(0,y+64);
+    ctx.bezierCurveTo(W*.34,y-188+t*124,W*.58,y+166-t*110,W,y-72);
+    ctx.lineWidth=j%12===0?1.3:1;
+    ctx.strokeStyle='rgba('+(i?'110,187,255':'40,95,255')+','+((i?.065:.18)*Math.sin(Math.PI*t)+(j%12===0?.10:0))+')';
+    ctx.stroke()
+   }
+   ctx.restore();
+   if(i===0){ctx.translate(0,H);ctx.scale(1,-1)}
+  }
+  ctx.setTransform(1,0,0,1,0,0);
+  ctx.globalCompositeOperation='destination-in';
+  const fade=ctx.createLinearGradient(0,0,w,0);
+  for(const [offset,opacity] of [[0,0],[.15,.12],[.37,1],[.65,1],[.86,.26],[1,0]])fade.addColorStop(offset,'rgba(0,0,0,'+opacity+')');
+  ctx.fillStyle=fade;ctx.fillRect(0,0,w,h);
+  ctx.globalCompositeOperation='source-over';
+  const frame=ctx.getImageData(0,0,w,h),src=frame.data.slice();
+  for(const a of row.querySelectorAll('a')){
+   const b=a.getBoundingClientRect(),r=b.height*d/2,half=b.width*d/2-r;
+   const cx=(180+b.left-rect.left+b.width/2)*d,cy=(80+b.top-rect.top+b.height/2)*d;
+   for(let y=Math.floor(cy-r);y<cy+r;y++)for(let x=Math.floor(cx-r-half);x<cx+r+half;x++){
+    const u=x-cx,v=y-cy,s=Math.sign(u)*Math.max(0,Math.abs(u)-half),q=Math.sqrt(s*s+v*v)/r;
+    if(q>=1)continue;
+    const k=.16+.58*Math.pow(q,5),ix=Math.round(x-s*k-u*.035),iy=Math.round(y-v*k);
+    const p=4*(y*w+x),m=4*(iy*w+ix);
+    for(let c=0;c<4;c++)frame.data[p+c]=src[m+c]
+   }
+  }
+  ctx.putImageData(frame,0,0)
+ }
+ const observer=new ResizeObserver(render);observer.observe(row);
+ row.querySelectorAll('a').forEach(a=>observer.observe(a));
+}
+</script>
+</body></html>
