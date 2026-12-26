@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gokul Gari | Web Developer & Designer</title>
+<meta name="description" content="Explore Gokul Gari’s web development projects, UI design work and experience at BCCL and Bharat Intern.">
+<link rel="icon" href="mark.png"><link rel="stylesheet" href="style.css?v=midnight7"><style>
+.preview{display:block}
+.buttons,.demo{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.caption{flex-wrap:wrap}
+.caption>div:first-child{flex:1 1 315px}
+.demo{justify-content:space-between;border-top:1px solid #ffffff28;padding:24px 0}
+.demo h4{font:600 19px M;margin:0}
+.more{margin:70px 0 24px}
+.buttons .glass{font-size:14px;min-height:45px;padding:0 17px;gap:8px;margin-top:0}
+.buttons .glass:first-child:not(:only-child){background-color:#265bec80}
+.project .buttons .glass:not(:hover){transform:none}
+@media(max-width:680px){.caption .buttons{margin-top:17px}.demo h4{width:100%}.buttons{gap:8px}.buttons .glass{font-size:13px;padding:0 12px}}
+</style></head>
+<body id="home">
+
+<header><div class="bar">
+<a class="brand" href="#home"><img src="mark.png" alt="">Gokul Gari</a>
+<nav id="nav"><a href="#home">Home</a><a href="#work">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a></nav>
+<a class="glass contact" href="#contact"><i><b aria-hidden="true"></b></i> Contact me</a>
+<button aria-controls="nav" aria-label="Menu" aria-expanded="false">☰</button>
+</div></header>
+<main>
+<section class="hero">
+<div class="intro"><h1>Web Developer<br>&amp; Designer<span>.</span></h1>
+<div class="bio">I’m Gokul Gari. I design interfaces in Figma and build them with React.<br>
+<a class="glass" href="https://drive.google.com/file/d/15jtQJ94rrqfHZwxxCewILgd_GOacw-ic/view?usp=drive_link" target="_blank" rel="noopener">View résumé <b aria-hidden="true"></b></a></div></div>
+</section>
+<section id="work" class="row"><aside>Portfolio</aside><div><div class="title"><h2>Selected work</h2><a class="glass" href="https://github.com/ggOOKKuull12345?tab=repositories" target="_blank" rel="noopener noreferrer">All projects <b aria-hidden="true"></b></a></div><div class="project">
+<a class="preview" href="https://bccl-umber.vercel.app/" aria-label="Open bccl" target="_blank" rel="noopener noreferrer"><div class="poster mine"><strong>BCCL</strong></div></a>
+<div class="caption"><div><h3>BCCL website</h3><p>Updated the interface for Bharat Coking Coal Limited during my frontend internship in Dhanbad.</p><small>React / Vite</small></div><div class="buttons"><a class="glass" href="https://bccl-umber.vercel.app/" target="_blank" rel="noopener noreferrer">View Website <b aria-hidden="true"></b></a><a class="glass" href="https://github.com/ggOOKKuull12345/bccl" target="_blank" rel="noopener noreferrer">View Code <b aria-hidden="true"></b></a></div></div></div>
+<div class="project">
+<a class="preview" href="https://github.com/ggOOKKuull12345/Student-Record-Management" aria-label="Open Student-Record-Management" target="_blank" rel="noopener noreferrer"><div class="poster data"><strong>DataOps<span>_</span></strong></div></a>
+<div class="caption"><div><h3>Student records</h3><p>A C program for organising student details and keeping records up to date.</p><small>C / Data management</small></div><div class="buttons"><a class="glass" href="https://github.com/ggOOKKuull12345/Student-Record-Management" target="_blank" rel="noopener noreferrer">View Code <b aria-hidden="true"></b></a></div></div></div>
+<div class="project">
+<a class="preview" href="https://ggookkuull12345.github.io/g-netflix/" aria-label="Open g-netflix" target="_blank" rel="noopener noreferrer"><div class="poster movie"><strong>G-NETFLIX</strong></div></a>
+<div class="caption"><div><h3>Netflix interface</h3><p>A recreation of the Netflix landing page built to practise layout, styling and JavaScript interactions.</p><small>HTML / CSS / JavaScript</small></div><div class="buttons"><a class="glass" href="https://ggookkuull12345.github.io/g-netflix/" target="_blank" rel="noopener noreferrer">View Website <b aria-hidden="true"></b></a><a class="glass" href="https://github.com/ggOOKKuull12345/g-netflix" target="_blank" rel="noopener noreferrer">View Code <b aria-hidden="true"></b></a></div></div></div>
+<h3 class="more">More websites</h3>
+<div class="demo"><h4>Gaming dashboard</h4><div class="buttons"><a class="glass" href="https://ggookkuull12345.github.io/gamecard/" target="_blank" rel="noopener noreferrer">View Website <b aria-hidden="true"></b></a><a class="glass" href="https://github.com/ggOOKKuull12345/gamecard" target="_blank" rel="noopener noreferrer">View Code <b aria-hidden="true"></b></a></div></div>
+<div class="demo"><h4>Profile card</h4><div class="buttons"><a class="glass" href="https://ggookkuull12345.github.io/profilecard/" target="_blank" rel="noopener noreferrer">View Website <b aria-hidden="true"></b></a><a class="glass" href="https://github.com/ggOOKKuull12345/profilecard" target="_blank" rel="noopener noreferrer">View Code <b aria-hidden="true"></b></a></div></div>
+<div class="demo"><h4>Personal portfolio · V2</h4><div class="buttons"><a class="glass" href="https://ggookkuull12345.github.io/portfolio2/" target="_blank" rel="noopener noreferrer">View Website <b aria-hidden="true"></b></a><a class="glass" href="https://github.com/ggOOKKuull12345/portfolio2" target="_blank" rel="noopener noreferrer">View Code <b aria-hidden="true"></b></a></div></div>
+<div class="demo"><h4>Personal portfolio · V1</h4><div class="buttons"><a class="glass" href="https://ggookkuull12345.github.io/Portfolio/" target="_blank" rel="noopener noreferrer">View Website <b aria-hidden="true"></b></a><a class="glass" href="https://github.com/ggOOKKuull12345/Portfolio" target="_blank" rel="noopener noreferrer">View Code <b aria-hidden="true"></b></a></div></div></div></section>
+<section id="about" class="row"><aside>About me</aside><div><h2>Gokul Gari</h2><div class="about"><img src="portrait.jpg" alt="Gokul Gari" loading="lazy"><div><p>I studied Computer Science and Engineering at BIT Sindri in Dhanbad (2022–2026). I enjoy working on both sides of a screen, sketching flows and prototypes in Figma, then building them with React and Tailwind CSS.</p><p>Outside web development, I edit photos and videos and practise solving problems in C and C++.</p><h3>5-star coder on HackerRank</h3><a class="under" href="https://drive.google.com/file/d/1CcP0iNFgBZLnN-iGHFh62FH1-VrYM7lQ/view" target="_blank" rel="noopener noreferrer">Smart India Hackathon · Internal selection <b aria-hidden="true"></b></a><br><a class="under" href="https://ggookkuull12345.github.io/profilecard/" target="_blank" rel="noopener noreferrer">Profile card <b aria-hidden="true"></b></a></div></div></div></section>
+<section id="skills" class="row"><aside>Skills</aside><div><h2>My toolkit</h2><div class="stack"><span><img src="react.svg" alt="">React</span><span><img src="javascript.svg" alt="">JavaScript</span><span><img src="html5.svg" alt="">HTML5</span><span><img src="css3.svg" alt="">CSS3</span><span><img src="tailwindcss.svg" alt="">Tailwind CSS</span><span><img src="mongodb.svg" alt="">MongoDB</span><span><img src="figma.svg" alt="">Figma</span><span><img src="git.svg" alt="">Git</span></div></div></section>
+<section id="experience" class="row"><aside>Experience</aside><div><h2>Where I’ve worked</h2><article><small>Jul – Aug 2025</small><div><h3>Web Development Intern · BCCL</h3><p>Reworked page layouts and improved frontend performance using React and Vite at Bharat Coking Coal Limited.</p></div><div class="buttons"><a class="glass" href="https://bccl-umber.vercel.app/" target="_blank" rel="noopener noreferrer">View Website <b aria-hidden="true"></b></a><a class="glass" href="https://github.com/ggOOKKuull12345/bccl" target="_blank" rel="noopener noreferrer">View Code <b aria-hidden="true"></b></a></div></article>
+<article><small>Dec 2023 – Jan 2024</small><div><h3>Web Developer · Bharat Intern</h3><p>Built a personal portfolio and a Netflix interface with HTML, CSS and JavaScript.</p></div><div class="buttons"><a class="glass" href="https://ggookkuull12345.github.io/g-netflix/" target="_blank" rel="noopener noreferrer">Netflix interface <b aria-hidden="true"></b></a><a class="glass" href="https://ggookkuull12345.github.io/portfolio2/" target="_blank" rel="noopener noreferrer">Portfolio <b aria-hidden="true"></b></a></div><a class="under" href="https://drive.google.com/file/d/13tHKLP5yChajaJfldgAUSu-5UTcxH_I7/view" target="_blank" rel="noopener noreferrer">Certificate <b aria-hidden="true"></b></a></article></div></section>
+</main>
+<footer id="contact"><h2>Let’s work together<span>.</span></h2><a class="mail" href="mailto:gokulgari120@gmail.com">gokulgari120@gmail.com <b aria-hidden="true"></b></a><div class="links"><a class="glass" href="https://github.com/ggOOKKuull12345" target="_blank" rel="noopener noreferrer">GitHub <b aria-hidden="true"></b></a><a class="glass" href="https://www.linkedin.com/in/gokulgari/" target="_blank" rel="noopener noreferrer">LinkedIn <b aria-hidden="true"></b></a><a class="glass" href="https://drive.google.com/file/d/15jtQJ94rrqfHZwxxCewILgd_GOacw-ic/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Résumé <b aria-hidden="true"></b></a><a href="#home">Back to top &uarr;</a></div></footer>
+<script>
+document.querySelectorAll('.glass').forEach(el=>el.onpointermove=e=>{
+ const b=el.getBoundingClientRect()
+ el.style.setProperty('--x',e.clientX-b.left+'px')
+ el.style.setProperty('--y',e.clientY-b.top+'px')
+})
+
+const menu=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰';nav.classList.toggle('show',open)}
+menu.onclick=()=>toggle(!nav.classList.contains('show'));
+document.addEventListener('click',e=>{if(e.target!==menu)toggle(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('show')){toggle(false);menu.focus()}});
+const links=[...nav.children];
+function highlight(){let active=links[0];for(const link of links)if(document.querySelector(link.hash).getBoundingClientRect().top<=140)active=link;
+links.forEach(a=>a.classList.toggle('active',a===active))}
+addEventListener('scroll',highlight,{passive:true});highlight()
+</script></body></html>
