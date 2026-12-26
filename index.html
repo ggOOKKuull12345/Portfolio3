@@ -2,7 +2,13 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gokul Gari | Web Developer & Designer</title>
 <meta name="description" content="Explore Gokul Gari’s web development projects, UI design work and experience at BCCL and Bharat Intern.">
-<link rel="icon" href="mark.png"><link rel="stylesheet" href="style.css"></head>
+<link rel="icon" href="mark.png"><link rel="stylesheet" href="style.css?v=glass-3"><style>
+header{background:linear-gradient(108deg,#86baff32,#0b142780 48%,#729ef626);box-shadow:inset 0 -1px #d4eeff55,0 6px 36px #0003}
+body:before{background:radial-gradient(ellipse 45% 56% at 23% 40%,#164fc58c,transparent),radial-gradient(ellipse 32% 47% at 90% 64%,#17469977,transparent),#03060e}
+.actions a,.grid a,article,.links a{position:relative;isolation:isolate;overflow:hidden;border-color:#d3eaff55;box-shadow:inset 0 1px 1px #ffffff85,inset 0 -2px 5px #95caff26,0 10px 30px #0004}
+.actions a::after,.grid a::after,article::after,.links a::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:radial-gradient(150px circle at var(--gx,18%) var(--gy,0%),#ddf4ff32,transparent),linear-gradient(175deg,#ffffff12,transparent 45%)}
+.actions a:last-child{background:linear-gradient(150deg,#aacfff42,#4d88df24 60%,#aacfff33)}
+</style></head>
 <body id="home">
 <header><div class="bar"><a href="#home" aria-label="Gokul Gari home"><img src="mark.png" alt="Gokul"></a>
 <nav id="nav"><a href="#home">Home</a><a href="#skills">Skills</a><a href="#about">About me</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#contact">Contact me</a></nav>
@@ -36,4 +42,15 @@ const links=[...nav.children];
 function highlight(){let active=links[0];for(const link of links)if(document.querySelector(link.hash).getBoundingClientRect().top<=140)active=link;
 links.forEach(a=>a.classList.toggle('active',a===active))}
 addEventListener('scroll',highlight,{passive:true});highlight()
+</script><script>
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){
+ document.querySelectorAll('.actions a,.grid a,article,.links a').forEach(el=>{
+  el.addEventListener('pointermove',e=>{
+   const r=el.getBoundingClientRect();
+   el.style.setProperty('--gx',(e.clientX-r.left)+'px');
+   el.style.setProperty('--gy',(e.clientY-r.top)+'px');
+  });
+  el.addEventListener('pointerleave',()=>{el.style.removeProperty('--gx');el.style.removeProperty('--gy')});
+ });
+}
 </script></body></html>
