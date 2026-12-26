@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gokul Gari | Web Developer & Designer</title>
+<meta name="description" content="Explore Gokul Gari’s web development projects, UI design work and experience at BCCL and Bharat Intern.">
+<link rel="icon" href="mark.png"><link rel="stylesheet" href="style.css"></head>
+<body id="home">
+<header><div class="bar"><a href="#home" aria-label="Gokul Gari home"><img src="mark.png" alt="Gokul"></a>
+<nav id="nav"><a href="#home">Home</a><a href="#skills">Skills</a><a href="#about">About me</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#contact">Contact me</a></nav>
+<button aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button></div></header>
+<main>
+<section class="wrap hero">
+<img src="portrait.jpg" alt="Gokul Gari">
+<div><div class="name">GOKUL GARI</div><h1>Web Developer &amp;<br><em>Graphic Designer</em></h1>
+<p>I design interfaces in Figma and build responsive websites with React and JavaScript. My background in graphic design and video editing shapes how I use colour, layout and motion on the web.</p>
+<div class="actions"><a href="https://github.com/ggOOKKuull12345">Go to my GitHub ↗</a><a href="Gokul-Gari-Resume.pdf" target="_blank">View my résumé ↗</a></div></div></section>
+<section id="skills" class="wrap block"><h2><em>Tech Stack</em> I Use</h2><div class="stack"><span><img src="react.svg" alt="">React</span><span><img src="javascript.svg" alt="">JavaScript</span><span><img src="html5.svg" alt="">HTML5</span><span><img src="css3.svg" alt="">CSS3</span><span><img src="tailwindcss.svg" alt="">Tailwind CSS</span><span><img src="mongodb.svg" alt="">MongoDB</span><span><img src="figma.svg" alt="">Figma</span><span><img src="git.svg" alt="">Git</span></div></section>
+<section class="wrap block" id="about"><h2><em>About</em> Me</h2><div class="about"><div><p>I studied Computer Science and Engineering at BIT Sindri in Dhanbad (2022–2026). I enjoy working on both sides of a screen, sketching flows and prototypes in Figma, then building them with React and Tailwind CSS.</p><p>Outside web development, I edit photos and videos and practise solving problems in C and C++.</p><h3>5-star coder on HackerRank</h3><a class="under" href="https://drive.google.com/file/d/1CcP0iNFgBZLnN-iGHFh62FH1-VrYM7lQ/view">Smart India Hackathon · Internal selection ↗</a><br><a class="under" href="https://ggookkuull12345.github.io/profilecard/">Profile card ↗</a></div><img src="about.jpg" alt="" loading="lazy"></div></section>
+<section id="experience" class="wrap block"><h2>Work <em>Experience</em></h2>
+<article><small>Jul – Aug 2025</small><div><h3>Web Development Intern · BCCL</h3><p>Reworked page layouts and improved frontend performance using React and Vite at Bharat Coking Coal Limited.</p></div><a class="under" href="https://github.com/ggOOKKuull12345/bccl">View code ↗</a></article>
+<article><small>Dec 2023 – Jan 2024</small><div><h3>Web Developer · Bharat Intern</h3><p>Built a personal portfolio and a Netflix interface with HTML, CSS and JavaScript.</p></div><a class="under" href="https://drive.google.com/file/d/13tHKLP5yChajaJfldgAUSu-5UTcxH_I7/view">Certificate ↗</a></article></section>
+<section id="work" class="wrap block"><h2>Check My <em>Projects</em></h2>
+<div class="grid">
+<a href="https://github.com/ggOOKKuull12345/bccl"><div class="cover mine"><strong>BCCL</strong></div><h3>BCCL website ↗</h3><p>Updated the interface for Bharat Coking Coal Limited during my frontend internship in Dhanbad.</p><small>React / Vite</small></a>
+<a href="https://github.com/ggOOKKuull12345/Student-Record-Management"><div class="cover data"><strong>DataOps<span>_</span></strong></div><h3>Student records ↗</h3><p>A C program for organising student details and keeping records up to date.</p><small>C / Data management</small></a>
+<a href="https://github.com/ggOOKKuull12345/g-netflix"><div class="cover movie"><strong>G-NETFLIX</strong></div><h3>Netflix interface ↗</h3><p>A recreation of the Netflix landing page built to practise layout, styling and JavaScript interactions.</p><small>HTML / CSS / JavaScript</small></a>
+</div><a class="under" href="https://github.com/ggOOKKuull12345?tab=repositories">All projects on GitHub ↗</a></section>
+</main>
+<footer id="contact"><div class="wrap"><h2><em>Contact</em> Me</h2><a class="mail" href="mailto:gokulgari120@gmail.com">gokulgari120@gmail.com ↗</a><div class="links"><a href="https://github.com/ggOOKKuull12345">GitHub ↗</a><a href="https://www.linkedin.com/in/gokulgari/">LinkedIn ↗</a><a href="#home">Back to top ↑</a></div></div></footer>
+<script>
+const menu=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰';nav.classList.toggle('show',open)}
+menu.onclick=()=>toggle(!nav.classList.contains('show'));
+document.addEventListener('click',e=>{if(e.target!==menu)toggle(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('show')){toggle(false);menu.focus()}});
+const links=[...nav.children];
+function highlight(){let active=links[0];for(const link of links)if(document.querySelector(link.hash).getBoundingClientRect().top<=140)active=link;
+links.forEach(a=>a.classList.toggle('active',a===active))}
+addEventListener('scroll',highlight,{passive:true});highlight()
+</script></body></html>
